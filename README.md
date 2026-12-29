@@ -2,7 +2,7 @@
 
 I'm a student learning web development and getting started with open source.
 
-**I work with:** HTML, CSS, JavaScript , Python , SQL 
+**I work with:** Python, JavaScript, SQL,  HTML, CSS,   
 
 **Projects**
 - [mytracker](https://github.com/mishratanishk31/mytracker): an offline-first expense tracker
