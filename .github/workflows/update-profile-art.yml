@@ -29,10 +29,11 @@ jobs:
       - name: Fetch current profile photo (avatar)
         run: curl -sL "https://github.com/mishratanishk31.png" -o source-photo.png
 
-      - name: Scrape real contribution data (no auth needed)
+      - name: Scrape real contribution data + commit messages
         run: python scripts/fetch_contributions.py
         env:
           GH_PROFILE_USER: mishratanishk31
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Render animated contribution graph SVG
         run: python scripts/render_heatmap_svg.py
@@ -43,8 +44,13 @@ jobs:
       - name: Render ASCII portrait
         run: python scripts/prep_photo.py && python scripts/make_ascii_svg.py
 
+      - name: Cache-bust image URLs in README
+        run: |
+          TS=$(date +%s)
+          sed -i -E "s#contrib-heatmap\\.svg(\\?v=[0-9]*)?#contrib-heatmap.svg?v=$TS#; s#tanishk-ascii\\.svg(\\?v=[0-9]*)?#tanishk-ascii.svg?v=$TS#; s#stats\\.svg(\\?v=[0-9]*)?#stats.svg?v=$TS#" README.md
+
       - name: Commit updated art
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg stats.svg tanishk-ascii.svg"
+          file_pattern: "README.md data/contributions.json contrib-heatmap.svg stats.svg tanishk-ascii.svg"

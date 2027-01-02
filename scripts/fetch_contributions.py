@@ -19,6 +19,8 @@ from bs4 import BeautifulSoup
 USERNAME = os.environ.get("GH_PROFILE_USER", "mishratanishk31")
 URL = f"https://github.com/users/{USERNAME}/contributions"
 OUT_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "contributions.json")
+TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+SEARCH_URL = "https://api.github.com/search/commits"
 
 
 def fetch_days():
@@ -48,6 +50,49 @@ def fetch_days():
 
     days.sort(key=lambda d: d["date"])
     return days
+
+
+def fetch_commits_by_day(start_date, end_date):
+    """Commit messages per day via GitHub's commit search API.
+    Uses GH_TOKEN when available (workflow); falls back to no auth."""
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-readme-bot/1.0"}
+    if TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+
+    by_day = {}
+    page = 1
+    while page <= 10:
+        resp = requests.get(
+            SEARCH_URL,
+            params={
+                "q": f"author:{USERNAME} committer-date:{start_date}..{end_date}",
+                "per_page": 100,
+                "page": page,
+                "sort": "committer-date",
+                "order": "asc",
+            },
+            headers=headers,
+            timeout=30,
+        )
+        if resp.status_code != 200:
+            print(f"commit search failed ({resp.status_code}) -- commit messages skipped", file=sys.stderr)
+            break
+        items = resp.json().get("items", [])
+        if not items:
+            break
+        for it in items:
+            date = it["commit"]["committer"]["date"][:10]
+            msg = it["commit"]["message"].splitlines()[0].strip()
+            repo = it["repository"]["full_name"].split("/")[-1]
+            by_day.setdefault(date, []).append({
+                "repo": repo,
+                "message": msg[:72],
+                "url": it["html_url"],
+            })
+        if len(items) < 100:
+            break
+        page += 1
+    return by_day
 
 
 def compute_current_streak(days):
@@ -83,7 +128,10 @@ def compute_longest_streak(days):
     return longest, longest_start, longest_end
 
 
-def build_data(days):
+def build_data(days, commits_by_day=None):
+    if commits_by_day:
+        for d in days:
+            d["commits"] = commits_by_day.get(d["date"], [])
     total = sum(d["count"] for d in days)
     active_days = sum(1 for d in days if d["count"] > 0)
     best = max(days, key=lambda d: d["count"])
@@ -98,7 +146,7 @@ def build_data(days):
 
     return {
         "username": USERNAME,
-        "generated_at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "range": {"start": days[0]["date"], "end": days[-1]["date"]},
         "total_contributions": total,
         "active_days": active_days,
@@ -113,7 +161,9 @@ def build_data(days):
 
 if __name__ == "__main__":
     days = fetch_days()
-    data = build_data(days)
+    commits_by_day = fetch_commits_by_day(days[0]["date"], days[-1]["date"])
+    data = build_data(days, commits_by_day)
+    print(f"commit messages found: {sum(len(v) for v in commits_by_day.values())}")
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     with open(OUT_PATH, "w") as f:
         json.dump(data, f, indent=2)

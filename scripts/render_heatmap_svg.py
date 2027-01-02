@@ -8,6 +8,7 @@ legend and a stats footer.
 Design inspired by Avi Vashishta's open profile repo (AVIVASHISHTA29).
 """
 import datetime
+import html
 import json
 import os
 
@@ -16,6 +17,7 @@ IN_PATH = os.path.join(HERE, "..", "data", "contributions.json")
 OUT_PATH = os.path.join(HERE, "..", "contrib-heatmap.svg")
 
 USER = "tanishk"
+GH_USER = "mishratanishk31"
 
 PALETTE = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353", "#69f0a0"]
 
@@ -65,7 +67,7 @@ def build_grid(days):
         weekday = (date.weekday() + 1) % 7
         while len(col) < weekday:
             col.append(None)
-        col.append((d["date"], d["count"], level_for(d["count"])))
+        col.append((d["date"], d["count"], level_for(d["count"]), d.get("commits", [])))
         if len(col) == 7:
             grid.append(col)
             col = []
@@ -97,7 +99,7 @@ def render(data):
             break
 
     canvas_w = PAD + LEFT_LABEL_W + art_w + PAD
-    stats_h = 88
+    stats_h = 112
     canvas_h = TITLEBAR_H + TOP_LABEL_H + art_h + stats_h + PAD
 
     css = f"""
@@ -143,14 +145,26 @@ def render(data):
         for ri, cell in enumerate(column):
             if cell is None:
                 continue
-            date_s, count, lvl = cell
+            date_s, count, lvl = cell[:3]
             gy = grid_top + ri * STEP
             delay = ci * COL_T + ri * ROW_T
             plural = "s" if count != 1 else ""
+            commits = cell[3] if len(cell) > 3 else []
+            tip = [f"{date_s}: {count} contribution{plural}"]
+            for c in commits[:6]:
+                tip.append(f"\u2022 {c['repo']}: {c['message']}")
+            if len(commits) > 6:
+                tip.append(f"+{len(commits) - 6} more")
+            if commits:
+                tip.append("Click to open these commits on GitHub")
+            tip_text = html.escape("\n".join(tip))
+            link = (f"https://github.com/search?q=author%3A{GH_USER}+committer-date%3A{date_s}"
+                    f"&amp;type=commits")
             parts.append(
+                f'<a href="{link}" target="_blank">'
                 f'<rect class="c" x="{gx}" y="{gy}" width="{CELL}" height="{CELL}" rx="2.5" '
                 f'fill="{PALETTE[lvl]}" style="animation-delay:{delay:.3f}s">'
-                f'<title>{date_s}: {count} contribution{plural}</title></rect>'
+                f'<title>{tip_text}</title></rect></a>'
             )
 
     leg_y = grid_top + art_h + 6
@@ -184,6 +198,12 @@ def render(data):
                  f'<tspan fill="{ACCENT}" font-weight="700">{ls} days</tspan></text>')
     parts.append(f'<text x="{canvas_w - PAD}" y="{ly}" font-size="12" fill="{MUTED}" text-anchor="end">'
                  f'best day <tspan fill="{GOLD}" font-weight="700">{best["count"]}</tspan> on {best["date"]}</text>')
+    ly += 24
+    updated = data.get("generated_at", "")[:16].replace("T", " ")
+    parts.append(f'<text x="{PAD}" y="{ly}" font-size="11" fill="{MUTED}">'
+                 f'hover a box for that day\u2019s commits \u00b7 click to open them on GitHub</text>')
+    parts.append(f'<text x="{canvas_w - PAD}" y="{ly}" font-size="11" fill="{MUTED}" text-anchor="end">'
+                 f'updated {updated} UTC</text>')
 
     parts.append("</svg>")
     return "".join(parts)
