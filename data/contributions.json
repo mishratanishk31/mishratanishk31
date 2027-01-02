@@ -1,13 +1,13 @@
 {
   "username": "mishratanishk31",
-  "generated_at": "2027-01-02T11:22:40Z",
+  "generated_at": "2027-01-02T11:50:18Z",
   "range": {
     "start": "2025-12-28",
     "end": "2027-01-02"
   },
-  "total_contributions": 56,
+  "total_contributions": 58,
   "active_days": 18,
-  "avg_per_active_day": 3.1,
+  "avg_per_active_day": 3.2,
   "current_streak": {
     "length": 12,
     "start": "2026-12-22",
@@ -20,7 +20,7 @@
   },
   "best_day": {
     "date": "2027-01-02",
-    "count": 15
+    "count": 17
   },
   "monthly": [
     {
@@ -77,1864 +77,2402 @@
     },
     {
       "month": "2027-01",
-      "total": 16
+      "total": 18
     }
   ],
   "days": [
     {
       "date": "2025-12-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2025-12-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2025-12-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2025-12-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-01-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-02-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-03-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-04-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-05-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-06-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-07-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-23",
       "count": 1,
-      "level": 2
+      "level": 1,
+      "commits": []
     },
     {
       "date": "2026-08-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-08-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-09-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-25",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-30",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-10-31",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-02",
       "count": 1,
-      "level": 2
+      "level": 1,
+      "commits": []
     },
     {
       "date": "2026-11-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-12",
       "count": 3,
-      "level": 4
+      "level": 3,
+      "commits": []
     },
     {
       "date": "2026-11-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-18",
       "count": 4,
-      "level": 4
+      "level": 4,
+      "commits": [
+        {
+          "repo": "diwali-home-work",
+          "message": "first commit",
+          "url": "https://github.com/mishratanishk31/diwali-home-work/commit/07ddf0dc6fbae6edeab755bd7ab96d54f3015cec"
+        },
+        {
+          "repo": "diwali-home-work",
+          "message": "Merge branch 'main' of https://github.com/mishratanishk31/diwali-home-wo",
+          "url": "https://github.com/mishratanishk31/diwali-home-work/commit/ce9bbf59be7930b09ff0dc5a4b2b0eff09c41cfe"
+        },
+        {
+          "repo": "diwali-home-work",
+          "message": "Delete tanishk directory",
+          "url": "https://github.com/mishratanishk31/diwali-home-work/commit/af300ebe566e42c541babc61f3328956b40f8205"
+        }
+      ]
     },
     {
       "date": "2026-11-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-22",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-23",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-24",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-25",
       "count": 2,
-      "level": 3
+      "level": 2,
+      "commits": [
+        {
+          "repo": "AetherAI",
+          "message": "Initial commit: AetherAI chatbot with vanilla HTML, CSS, and JS",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/afb901728d0f2fb26a5dae53f2fe3c1aade4117c"
+        }
+      ]
     },
     {
       "date": "2026-11-26",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-27",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-28",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-29",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-11-30",
       "count": 6,
-      "level": 4
+      "level": 4,
+      "commits": []
     },
     {
       "date": "2026-12-01",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-02",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-03",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-04",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-05",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-06",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-07",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-08",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-09",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-10",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-11",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-12",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-13",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-14",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-15",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-16",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-17",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-18",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-19",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-20",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-21",
       "count": 0,
-      "level": 0
+      "level": 0,
+      "commits": []
     },
     {
       "date": "2026-12-22",
       "count": 3,
-      "level": 4
+      "level": 3,
+      "commits": [
+        {
+          "repo": "mishratanishk31",
+          "message": "Initial commit",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/a276293c13158c952fe72526dd7da3d025e015bd"
+        },
+        {
+          "repo": "mishratanishk31",
+          "message": "Add profile introduction",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/c07c18411870d8f7d133ec3ac14bbe14f3a83386"
+        }
+      ]
     },
     {
       "date": "2026-12-23",
       "count": 2,
-      "level": 3
+      "level": 2,
+      "commits": []
     },
     {
       "date": "2026-12-24",
       "count": 2,
-      "level": 3
+      "level": 2,
+      "commits": [
+        {
+          "repo": "mishratanishk31",
+          "message": "Update README.md",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/bc073e005294e0fda452b499c39f4c2f608490f4"
+        }
+      ]
     },
     {
       "date": "2026-12-25",
       "count": 1,
-      "level": 2
+      "level": 1,
+      "commits": []
     },
     {
       "date": "2026-12-26",
       "count": 4,
-      "level": 4
+      "level": 4,
+      "commits": [
+        {
+          "repo": "open-source-notes",
+          "message": "Initial commit",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/5f3e271ce5899665ea8cb2d6fa188318f7a6ceee"
+        },
+        {
+          "repo": "open-source-notes",
+          "message": "Add notes for Tab bug fix",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/242734dbe0655c808cb715ab22502a7eae090bce"
+        },
+        {
+          "repo": "open-source-notes",
+          "message": "Create 2026-12-27.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/0afdec3fde9293727fe4c50ee2681073670ba0e1"
+        }
+      ]
     },
     {
       "date": "2026-12-27",
       "count": 1,
-      "level": 2
+      "level": 1,
+      "commits": [
+        {
+          "repo": "open-source-notes",
+          "message": "Update 2026-12-27.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/b162cedd42abd495dd1b5a22752a56410088cd8b"
+        }
+      ]
     },
     {
       "date": "2026-12-28",
       "count": 2,
-      "level": 3
+      "level": 2,
+      "commits": [
+        {
+          "repo": "daily-git-practice-2026-12-28",
+          "message": "docs: add daily Git practice notes",
+          "url": "https://github.com/mishratanishk31/daily-git-practice-2026-12-28/commit/ad27ea5b24498272d74bcc15c5367e172afce5f3"
+        }
+      ]
     },
     {
       "date": "2026-12-29",
       "count": 4,
-      "level": 4
+      "level": 4,
+      "commits": [
+        {
+          "repo": "open-source-notes",
+          "message": "Create 2026-12-29.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/6e062a47c3950dff4e40bd64061d81c87680cf00"
+        },
+        {
+          "repo": "open-source-notes",
+          "message": "Update 2026-12-29.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/733d93332e34034f7261b18d26cb342773aea235"
+        }
+      ]
     },
     {
       "date": "2026-12-30",
       "count": 3,
-      "level": 4
+      "level": 3,
+      "commits": [
+        {
+          "repo": "mishratanishk31",
+          "message": "Update README.md",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/153b5b378e8af5da71537ef80c240364dd73ba2d"
+        },
+        {
+          "repo": "open-source-notes",
+          "message": "Create 2026-12-30.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/790861930f6e70b32349eec6db6d9f1dd655337e"
+        }
+      ]
     },
     {
       "date": "2026-12-31",
       "count": 1,
-      "level": 2
+      "level": 1,
+      "commits": [
+        {
+          "repo": "open-source-notes",
+          "message": "Create 2026-12-31.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/09b9971adf444be43151d003e0fd39a5ff457b99"
+        }
+      ]
     },
     {
       "date": "2027-01-01",
       "count": 1,
-      "level": 2
+      "level": 1,
+      "commits": [
+        {
+          "repo": "open-source-notes",
+          "message": "Create 2027-01-01.md",
+          "url": "https://github.com/mishratanishk31/open-source-notes/commit/17730d087f15cf5e15db6c3d589a791d29e6334f"
+        }
+      ]
     },
     {
       "date": "2027-01-02",
-      "count": 15,
-      "level": 4
+      "count": 17,
+      "level": 4,
+      "commits": [
+        {
+          "repo": "AetherAI",
+          "message": "Add files via upload",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/34d760b7c98c8ce5273089934e084f9e12a1e3d4"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Update index.html",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/603de141485bf661f225ad83882d9c558f9c3b14"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Merge pull request #1 from mishratanishk31/mishratanishk31-patch-1",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/e864dcaa1bc9b40e0cd5a3173bf46ecb24e50f90"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Update app.js",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/012b7c698cc8690dc1ced8e694b69a623593f695"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Add files via upload",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/96e880432d4932cf0134f20094d778987b886366"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Merge pull request #2 from mishratanishk31/mishratanishk31-patch-1",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/c0de21a219a6d927f694eca3cd6d5c5840884876"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Update README.md",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/af111045cdaf73a3a44cbf98bbe6431e58e42159"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Add files via upload",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/68b7e5697cee3716f5a38e4fcf4f9f0357ad1658"
+        },
+        {
+          "repo": "AetherAI",
+          "message": "Merge pull request #3 from mishratanishk31/mishratanishk31-patch-1",
+          "url": "https://github.com/mishratanishk31/AetherAI/commit/1f9ec16bce94bdab3a5dd4ac47eb2a9411ccff16"
+        },
+        {
+          "repo": "mishratanishk31",
+          "message": "feat: terminal-style profile README with auto-updating contribution grap",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/de7defa08b06ccd4669892da7ee5e05cd9939655"
+        },
+        {
+          "repo": "mishratanishk31",
+          "message": "feat: add heatmap, stats card and ASCII portrait renderers",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/b091e71935c4ae51e5dfd90e5fd0503be1b7b94f"
+        },
+        {
+          "repo": "mishratanishk31",
+          "message": "fix: add stats card renderer script",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/7c24839db0350312cb030d92e04662f1a8433aea"
+        },
+        {
+          "repo": "mishratanishk31",
+          "message": "chore: refresh contribution graph [skip ci]",
+          "url": "https://github.com/mishratanishk31/mishratanishk31/commit/9110caabc834998503024ab38fa1bb5e10617987"
+        }
+      ]
     }
   ]
 }

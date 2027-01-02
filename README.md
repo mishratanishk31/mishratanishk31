@@ -5,7 +5,7 @@
 
 <h3><code>tanishk@github ~ $ ./contributions.sh</code></h3>
 
-<img src="./contrib-heatmap.svg?v=1" width="860" alt="Tanishk's GitHub contribution graph - auto-refreshed daily. Hover a box for that day's commits." />
+<img src="./contrib-heatmap.svg?v=1798890618" width="860" alt="Tanishk's GitHub contribution graph - auto-refreshed daily. Hover a box for that day's commits." />
 
 <br>
 <br>
@@ -17,8 +17,8 @@
 
 <table>
 <tr>
-<td valign="top"><img src="./tanishk-ascii.svg?v=1" width="420" alt="Tanishk Mishra - ASCII portrait" /></td>
-<td valign="top"><img src="./stats.svg?v=1" width="420" alt="Tanishk's GitHub streak and contribution stats - auto-refreshed daily" /></td>
+<td valign="top"><img src="./tanishk-ascii.svg?v=1798890618" width="420" alt="Tanishk Mishra - ASCII portrait" /></td>
+<td valign="top"><img src="./stats.svg?v=1798890618" width="420" alt="Tanishk's GitHub streak and contribution stats - auto-refreshed daily" /></td>
 </tr>
 </table>
 
